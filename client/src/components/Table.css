@@ -1,0 +1,117 @@
+.table {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 20px;
+  background: #141b29;
+}
+
+.table header,
+.table footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.card-label {
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: #1f2a3c;
+  min-width: 64px;
+  text-align: center;
+}
+
+.card-img {
+  width: 72px;
+  height: 104px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  object-fit: cover;
+  background: #0d111b;
+}
+
+.players article {
+  border: 2px solid #253146;
+  padding: 1.2rem;
+  border-radius: 18px;
+  margin-bottom: 1rem;
+  background: rgba(31, 42, 60, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.players article.hero {
+  transform: translateY(-4px);
+}
+
+.players article.busted {
+  opacity: 0.5;
+}
+
+.player-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.player-meta {
+  margin: 0.2rem 0 0;
+  color: #9fb3d1;
+  font-size: 0.85rem;
+}
+
+.color-pill {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid rgba(0, 0, 0, 0.2);
+}
+
+.players .cards {
+  padding: 0.75rem;
+  border-radius: 14px;
+}
+
+.player-status {
+  display: inline-flex;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.85rem;
+}
+
+footer button {
+  margin-left: 0.5rem;
+}
+
+.hand-total {
+  margin: 0.4rem 0;
+  font-weight: 600;
+}
+
+.round-timer {
+  margin-top: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(2, 211, 125, 0.15);
+  color: #02d37d;
+  font-size: 0.95rem;
+  display: inline-block;
+}
+
+.round-result {
+  margin: 1.25rem 0;
+  padding: 0.85rem 1.2rem;
+  border-radius: 14px;
+  background: linear-gradient(120deg, rgba(2, 211, 125, 0.2), rgba(17, 138, 178, 0.25));
+  color: #f7faff;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}

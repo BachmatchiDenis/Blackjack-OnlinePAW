@@ -1,0 +1,18 @@
+# Node / front-end
+client/node_modules/
+client/dist/
+client/.vite/
+client/.env.local
+npm-debug.log*
+
+# Java / backend
+server/target/
+server/.classpath
+server/.project
+server/.settings/
+
+# Common
+*.log
+.idea/
+.vscode/
+.DS_Store
